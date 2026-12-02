@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+d1/
+documento/
+.DS_Store
