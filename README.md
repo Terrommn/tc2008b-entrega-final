@@ -13,6 +13,9 @@ Compara los tres agentes del curso en los mismos laberintos del TestBed (coorden
 - `graficas.py`: lee `resultados.csv` y genera `tabla_resumen.csv` y las graficas de `graficas/`.
 - `laberintos/`: los 3 laberintos asignados y `variantes/` con 10, 20 y 30% de obstaculos.
 - `resultados/json/`: JSON de resultado de los tres agentes por escenario (el robotito solo cuando llego).
+- `resultados/qlearning_d3/`: `tabla_q.json` y `entrenamiento.csv` del Desafio 3 (semilla 42).
+- `desafio1/robotito_d1_original.py`: codigo original del Desafio 1.
+- `videos/`: videos de los desafios 1, 2 y 3.
 - `capturas/`: capturas del Visualizador del TestBed (envios #286, #287 y #288 en Facil).
 
 ## Requisitos
