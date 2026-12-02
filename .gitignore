@@ -3,3 +3,5 @@ __pycache__/
 d1/
 documento/
 .DS_Store
+herramientas/escribir_doc.py
+entrega/
